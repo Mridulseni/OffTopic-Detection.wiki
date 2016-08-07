@@ -11,6 +11,7 @@ The live demo of this project brings up a more clear picture of how this tool wo
 
 The code examples are neat and understandable. Each of the python files had different purposes for the detection. The code works in multiple steps. It includes some features for detecting off topic pages in some ways. The commands are useful and produced correct results in the end. I tried using some of the commands for detecting offtopic for one timemap, changing the threshold value, collection of uri from Archive-IT. 
 
+I am more towards understanding the methods like Cosine similarity, Jaccard similarity coefficient and how is it affecting the efficiency for the detection. 
 
-
+Note: After using the tool I thought how about a development of UI which will be much easier for the public to use and command line tool requires steps that may not be favorable for public. Giving the tool a weblook will be much more applicable to people and they can use this tool at ease.
 
